@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>webtables</title>
+</head>
+<style>
+    .red{
+        color: red;
+    }
+    hr{
+        border: 0.3px dashed skyblue ;
+        height: 1px;
+        background:midnightblue;
+    } .ph{
+        margin-right:-100px;
+    } .wt{
+        margin-right: -50px;
+    }
+    
+
+</style>
+<body>
+    <h1>Request for White Paper</h1>
+    <p>Please filll out the form below. If you have any questions,please e-mail white_paper@ektron.Company</p>
+   <p><span class="red">*</span> -required fields</p>
+   <hr>
+    <form>
+    <table>
+        <tr>
+            <td><span class="red">*</span> First Name:</td>
+            <td><input type="text" name="fname" class="label"></td>
+        </tr>
+         <tr>
+            <td><span class="red">*</span> Last Name:</td>
+            <td><input type="text" name="lname" class="label"></td>
+        </tr>
+        <tr>
+            <td>Company name</td>
+            <td><input type="text" class="width" name="companyname" class="label"></td>
+        </tr>
+        <tr>
+            <td>Company / personal Website:</td>
+            <td><input type="text" class="width" name="companyname" class="label"></td>
+        </tr>
+        <tr>
+            <td><span class="red">*</span> Email:</td>
+            <td><input type="text" name="Email" class="label"></td>
+        </tr>
+        <tr>
+            <td>Phone:</td>
+            <td><input type="text" name="email" class="ph"></td>
+            <td>Exit:</td>
+            <td><input type="text" name="exit" class="wt" ></td>
+        </tr>
+        <tr>
+            <td><span class="red">*</span>Country:</td>
+            <td class="label">
+                <select>
+                    <option selected>India</option>
+                    <option>United Kindom</option>
+                    <option>Russian</option>
+                    <option>United States</option>
+                </select>
+            </td>
+        </tr>
+        <tr><td>Comments:</td></tr>
+        <tr>
+            <td></td>
+            <td><textarea rows="4" cols="50"></textarea></td>
+        </tr>
+
+    </table>
+    </form>
+</body>
+</html>
